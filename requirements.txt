@@ -1,0 +1,37 @@
+# Slack Bot Gereksinimleri
+slack-bolt==1.18.0
+slack-sdk==3.23.0
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Veritabanı
+sqlalchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.9
+
+# Zamanlayıcı
+apscheduler==3.10.4
+
+# Çevre Değişkenleri
+python-dotenv==1.0.0
+
+# Tarih/Saat İşlemleri
+pytz==2023.3
+
+# HTTP İstekleri
+httpx==0.25.1
+
+# Ödeme (Stripe)
+stripe==7.4.0
+
+# Raporlama
+jinja2==3.1.2
+reportlab==4.0.7
+
+# Geliştirme
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
