@@ -215,8 +215,8 @@ MIT License - Detaylar için [LICENSE](LICENSE) dosyasına bakın.
 
 **Ogun Yildirim**
 
-- LinkedIn: [Profiliniz]
-- GitHub: [@kullanici-adiniz]
+- LinkedIn: www.linkedin.com/in/ogün-yıldırım
+- GitHub: https://github.com/OgunYildirim
 - Email: ogun.271010@gmail.com
 
 ---
